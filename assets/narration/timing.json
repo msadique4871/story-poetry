@@ -1,0 +1,618 @@
+{
+  "01": {
+    "duration": 39.48,
+    "lines": [
+      {
+        "t": 0.0,
+        "dur": 2.5,
+        "text": "The kitchen keeps the dark in its blue bowl.",
+        "words": [
+          {
+            "t": 0.0,
+            "dur": 0.14,
+            "text": "The"
+          },
+          {
+            "t": 0.14,
+            "dur": 0.28,
+            "text": "kitchen"
+          },
+          {
+            "t": 0.42,
+            "dur": 0.4,
+            "text": "keeps"
+          },
+          {
+            "t": 0.82,
+            "dur": 0.24,
+            "text": "the"
+          },
+          {
+            "t": 1.06,
+            "dur": 0.3,
+            "text": "dark"
+          },
+          {
+            "t": 1.36,
+            "dur": 0.36,
+            "text": "in"
+          },
+          {
+            "t": 1.72,
+            "dur": 0.14,
+            "text": "its"
+          },
+          {
+            "t": 1.86,
+            "dur": 0.28,
+            "text": "blue"
+          },
+          {
+            "t": 2.14,
+            "dur": 0.36,
+            "text": "bowl."
+          }
+        ]
+      },
+      {
+        "t": 3.32,
+        "dur": 2.32,
+        "text": "The clock's hands are a knife, laid flat.",
+        "words": [
+          {
+            "t": 3.32,
+            "dur": 0.08,
+            "text": "The"
+          },
+          {
+            "t": 3.4,
+            "dur": 0.4,
+            "text": "clock's"
+          },
+          {
+            "t": 3.8,
+            "dur": 0.24,
+            "text": "hands"
+          },
+          {
+            "t": 4.04,
+            "dur": 0.36,
+            "text": "are"
+          },
+          {
+            "t": 4.4,
+            "dur": 0.16,
+            "text": "a"
+          },
+          {
+            "t": 4.56,
+            "dur": 0.36,
+            "text": "knife,"
+          },
+          {
+            "t": 5.1,
+            "dur": 0.18,
+            "text": "laid"
+          },
+          {
+            "t": 5.28,
+            "dur": 0.36,
+            "text": "flat."
+          }
+        ]
+      },
+      {
+        "t": 6.52,
+        "dur": 2.16,
+        "text": "Rain knocks once, then again, softer.",
+        "words": [
+          {
+            "t": 6.52,
+            "dur": 0.22,
+            "text": "Rain"
+          },
+          {
+            "t": 6.74,
+            "dur": 0.26,
+            "text": "knocks"
+          },
+          {
+            "t": 7.0,
+            "dur": 0.4,
+            "text": "once,"
+          },
+          {
+            "t": 7.66,
+            "dur": 0.08,
+            "text": "then"
+          },
+          {
+            "t": 7.74,
+            "dur": 0.3,
+            "text": "again,"
+          },
+          {
+            "t": 8.34,
+            "dur": 0.34,
+            "text": "softer."
+          }
+        ]
+      },
+      {
+        "t": 9.4,
+        "dur": 1.9,
+        "text": "The way memory asks before it stays.",
+        "words": [
+          {
+            "t": 9.4,
+            "dur": 0.08,
+            "text": "The"
+          },
+          {
+            "t": 9.48,
+            "dur": 0.14,
+            "text": "way"
+          },
+          {
+            "t": 9.62,
+            "dur": 0.28,
+            "text": "memory"
+          },
+          {
+            "t": 9.9,
+            "dur": 0.46,
+            "text": "asks"
+          },
+          {
+            "t": 10.36,
+            "dur": 0.42,
+            "text": "before"
+          },
+          {
+            "t": 10.78,
+            "dur": 0.22,
+            "text": "it"
+          },
+          {
+            "t": 11.0,
+            "dur": 0.3,
+            "text": "stays."
+          }
+        ]
+      },
+      {
+        "t": 12.42,
+        "dur": 1.8,
+        "text": "Somewhere a train unbuttons the night.",
+        "words": [
+          {
+            "t": 12.42,
+            "dur": 0.28,
+            "text": "Somewhere"
+          },
+          {
+            "t": 12.7,
+            "dur": 0.26,
+            "text": "a"
+          },
+          {
+            "t": 12.96,
+            "dur": 0.24,
+            "text": "train"
+          },
+          {
+            "t": 13.2,
+            "dur": 0.6,
+            "text": "unbuttons"
+          },
+          {
+            "t": 13.8,
+            "dur": 0.16,
+            "text": "the"
+          },
+          {
+            "t": 13.96,
+            "dur": 0.26,
+            "text": "night."
+          }
+        ]
+      },
+      {
+        "t": 15.04,
+        "dur": 2.24,
+        "text": "The city hums one long grey vowel.",
+        "words": [
+          {
+            "t": 15.04,
+            "dur": 0.1,
+            "text": "The"
+          },
+          {
+            "t": 15.14,
+            "dur": 0.24,
+            "text": "city"
+          },
+          {
+            "t": 15.38,
+            "dur": 0.52,
+            "text": "hums"
+          },
+          {
+            "t": 15.9,
+            "dur": 0.2,
+            "text": "one"
+          },
+          {
+            "t": 16.1,
+            "dur": 0.38,
+            "text": "long"
+          },
+          {
+            "t": 16.48,
+            "dur": 0.3,
+            "text": "grey"
+          },
+          {
+            "t": 16.78,
+            "dur": 0.5,
+            "text": "vowel."
+          }
+        ]
+      },
+      {
+        "t": 17.92,
+        "dur": 3.6,
+        "text": "I pour the tea a lep grow cold, and listen to the cabinets settle.",
+        "words": [
+          {
+            "t": 17.92,
+            "dur": 0.16,
+            "text": "I"
+          },
+          {
+            "t": 18.08,
+            "dur": 0.24,
+            "text": "pour"
+          },
+          {
+            "t": 18.32,
+            "dur": 0.18,
+            "text": "the"
+          },
+          {
+            "t": 18.5,
+            "dur": 0.28,
+            "text": "tea"
+          },
+          {
+            "t": 18.78,
+            "dur": 0.14,
+            "text": "a"
+          },
+          {
+            "t": 18.92,
+            "dur": 0.24,
+            "text": "lep"
+          },
+          {
+            "t": 19.16,
+            "dur": 0.24,
+            "text": "grow"
+          },
+          {
+            "t": 19.4,
+            "dur": 0.44,
+            "text": "cold,"
+          },
+          {
+            "t": 20.16,
+            "dur": 0.08,
+            "text": "and"
+          },
+          {
+            "t": 20.24,
+            "dur": 0.22,
+            "text": "listen"
+          },
+          {
+            "t": 20.46,
+            "dur": 0.2,
+            "text": "to"
+          },
+          {
+            "t": 20.66,
+            "dur": 0.16,
+            "text": "the"
+          },
+          {
+            "t": 20.82,
+            "dur": 0.32,
+            "text": "cabinets"
+          },
+          {
+            "t": 21.14,
+            "dur": 0.38,
+            "text": "settle."
+          }
+        ]
+      },
+      {
+        "t": 21.92,
+        "dur": 1.02,
+        "text": "Not everything ends.",
+        "words": [
+          {
+            "t": 21.92,
+            "dur": 0.16,
+            "text": "Not"
+          },
+          {
+            "t": 22.08,
+            "dur": 0.24,
+            "text": "everything"
+          },
+          {
+            "t": 22.32,
+            "dur": 0.62,
+            "text": "ends."
+          }
+        ]
+      },
+      {
+        "t": 23.6,
+        "dur": 4.78,
+        "text": "Some things only lose their names, and then lean closer, like furniture in a small room,",
+        "words": [
+          {
+            "t": 23.6,
+            "dur": 0.22,
+            "text": "Some"
+          },
+          {
+            "t": 23.82,
+            "dur": 0.22,
+            "text": "things"
+          },
+          {
+            "t": 24.04,
+            "dur": 0.34,
+            "text": "only"
+          },
+          {
+            "t": 24.38,
+            "dur": 0.32,
+            "text": "lose"
+          },
+          {
+            "t": 24.7,
+            "dur": 0.28,
+            "text": "their"
+          },
+          {
+            "t": 24.98,
+            "dur": 0.32,
+            "text": "names,"
+          },
+          {
+            "t": 25.46,
+            "dur": 0.08,
+            "text": "and"
+          },
+          {
+            "t": 25.54,
+            "dur": 0.16,
+            "text": "then"
+          },
+          {
+            "t": 25.7,
+            "dur": 0.2,
+            "text": "lean"
+          },
+          {
+            "t": 25.9,
+            "dur": 0.56,
+            "text": "closer,"
+          },
+          {
+            "t": 26.72,
+            "dur": 0.2,
+            "text": "like"
+          },
+          {
+            "t": 26.92,
+            "dur": 0.42,
+            "text": "furniture"
+          },
+          {
+            "t": 27.34,
+            "dur": 0.36,
+            "text": "in"
+          },
+          {
+            "t": 27.7,
+            "dur": 0.12,
+            "text": "a"
+          },
+          {
+            "t": 27.82,
+            "dur": 0.2,
+            "text": "small"
+          },
+          {
+            "t": 28.02,
+            "dur": 0.36,
+            "text": "room,"
+          }
+        ]
+      },
+      {
+        "t": 28.38,
+        "dur": 2.7,
+        "text": "patient as flour, heavy as sleep.",
+        "words": [
+          {
+            "t": 28.38,
+            "dur": 0.74,
+            "text": "patient"
+          },
+          {
+            "t": 29.12,
+            "dur": 0.46,
+            "text": "as"
+          },
+          {
+            "t": 29.58,
+            "dur": 0.38,
+            "text": "flour,"
+          },
+          {
+            "t": 30.42,
+            "dur": 0.2,
+            "text": "heavy"
+          },
+          {
+            "t": 30.62,
+            "dur": 0.18,
+            "text": "as"
+          },
+          {
+            "t": 30.8,
+            "dur": 0.28,
+            "text": "sleep."
+          }
+        ]
+      },
+      {
+        "t": 32.06,
+        "dur": 1.84,
+        "text": "The stars are crumbs on the tablecloth.",
+        "words": [
+          {
+            "t": 32.06,
+            "dur": 0.12,
+            "text": "The"
+          },
+          {
+            "t": 32.18,
+            "dur": 0.22,
+            "text": "stars"
+          },
+          {
+            "t": 32.4,
+            "dur": 0.18,
+            "text": "are"
+          },
+          {
+            "t": 32.58,
+            "dur": 0.26,
+            "text": "crumbs"
+          },
+          {
+            "t": 32.84,
+            "dur": 0.2,
+            "text": "on"
+          },
+          {
+            "t": 33.04,
+            "dur": 0.12,
+            "text": "the"
+          },
+          {
+            "t": 33.16,
+            "dur": 0.74,
+            "text": "tablecloth."
+          }
+        ]
+      },
+      {
+        "t": 34.48,
+        "dur": 0.92,
+        "text": "I wipe them off.",
+        "words": [
+          {
+            "t": 34.48,
+            "dur": 0.18,
+            "text": "I"
+          },
+          {
+            "t": 34.66,
+            "dur": 0.24,
+            "text": "wipe"
+          },
+          {
+            "t": 34.9,
+            "dur": 0.22,
+            "text": "them"
+          },
+          {
+            "t": 35.12,
+            "dur": 0.28,
+            "text": "off."
+          }
+        ]
+      },
+      {
+        "t": 36.22,
+        "dur": 3.26,
+        "text": "The dark sits down beside me, quiet, asking for a spoon.",
+        "words": [
+          {
+            "t": 36.22,
+            "dur": 0.1,
+            "text": "The"
+          },
+          {
+            "t": 36.32,
+            "dur": 0.26,
+            "text": "dark"
+          },
+          {
+            "t": 36.58,
+            "dur": 0.24,
+            "text": "sits"
+          },
+          {
+            "t": 36.82,
+            "dur": 0.32,
+            "text": "down"
+          },
+          {
+            "t": 37.14,
+            "dur": 0.26,
+            "text": "beside"
+          },
+          {
+            "t": 37.4,
+            "dur": 0.36,
+            "text": "me,"
+          },
+          {
+            "t": 38.06,
+            "dur": 0.3,
+            "text": "quiet,"
+          },
+          {
+            "t": 38.64,
+            "dur": 0.24,
+            "text": "asking"
+          },
+          {
+            "t": 38.88,
+            "dur": 0.24,
+            "text": "for"
+          },
+          {
+            "t": 39.12,
+            "dur": 0.12,
+            "text": "a"
+          },
+          {
+            "t": 39.24,
+            "dur": 0.24,
+            "text": "spoon."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+name: render
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install pinned hyperframes CLI
+        run: npm i -g hyperframes@0.7.109
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Ensure browser
+        run: |
+          npx hyperframes browser ensure || true
+          npx playwright install --with-deps chromium chromium-headless-shell || true
+
+      - name: Render MP4
+        run: hyperframes render -w 4 -o renders/video.mp4
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.repository.name }}
+          path: |
+            renders/video.mp4
+            captions.srt
+          if-no-files-found: error
+          retention-days: 7

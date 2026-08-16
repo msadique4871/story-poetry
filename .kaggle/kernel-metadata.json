@@ -1,0 +1,14 @@
+{
+  "id": "sadique2k22/chatterbox-tts-story-poetry",
+  "title": "chatterbox-tts-story-poetry",
+  "code_file": "kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "category_ids": [
+    "gpu"
+  ],
+  "docker_image_python_version": "3.11"
+}

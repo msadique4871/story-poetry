@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>story-poetry</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      #root > div[data-composition-src] { position: absolute; inset: 0; }
+
+      #cap-stage { position: absolute; left: 4%; width: 92%; top: 50%; height: 0;
+        pointer-events: none; z-index: 41; }
+      #cap-stage .cap-row { position: absolute; left: 50%; top: 0;
+        transform: translateX(-50%) translateY(-50%);
+        max-width: 100%;
+        text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900;
+        font-size: 58px; line-height: 1.2; letter-spacing: -0.02em;
+        color: #f6f5f0;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85), 0 0 2px rgba(0, 0, 0, 0.9);
+        will-change: opacity; }
+
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="root" data-start="0" data-width="1080" data-height="1920" data-duration="43.58">
+      <div id="el-verse" data-composition-id="verse" data-composition-src="compositions/frames/00-verse.html" data-start="0.00" data-duration="43.58" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="cap-stage"></div>
+    <audio id="narration" src="assets/narration/story-poetry-narration.wav" data-start="0.60" data-duration="39.48" data-track-index="30" data-volume="1"></audio>
+    <audio id="bgm" src="assets/audio/bgm.wav" data-start="0" data-duration="43.58" data-track-index="31" data-volume="0.16"></audio>
+    </div>
+    <script>
+      window.__karaoke = {"duration": 39.48, "lines": [{"t": 0.0, "dur": 1.86, "text": "The kitchen keeps the dark in its", "words": [{"t": 0.0, "dur": 0.14, "text": "The"}, {"t": 0.14, "dur": 0.28, "text": "kitchen"}, {"t": 0.42, "dur": 0.4, "text": "keeps"}, {"t": 0.82, "dur": 0.24, "text": "the"}, {"t": 1.06, "dur": 0.3, "text": "dark"}, {"t": 1.36, "dur": 0.36, "text": "in"}, {"t": 1.72, "dur": 0.14, "text": "its"}]}, {"t": 1.86, "dur": 0.64, "text": "blue bowl.", "words": [{"t": 1.86, "dur": 0.28, "text": "blue"}, {"t": 2.14, "dur": 0.36, "text": "bowl."}]}, {"t": 3.32, "dur": 1.78, "text": "The clock's hands are a knife, laid", "words": [{"t": 3.32, "dur": 0.08, "text": "The"}, {"t": 3.4, "dur": 0.4, "text": "clock's"}, {"t": 3.8, "dur": 0.24, "text": "hands"}, {"t": 4.04, "dur": 0.36, "text": "are"}, {"t": 4.4, "dur": 0.16, "text": "a"}, {"t": 4.56, "dur": 0.36, "text": "knife,"}, {"t": 5.1, "dur": 0.18, "text": "laid"}]}, {"t": 5.28, "dur": 0.36, "text": "flat.", "words": [{"t": 5.28, "dur": 0.36, "text": "flat."}]}, {"t": 6.52, "dur": 1.26, "text": "Rain knocks once, then again,", "words": [{"t": 6.52, "dur": 0.22, "text": "Rain"}, {"t": 6.74, "dur": 0.26, "text": "knocks"}, {"t": 7.0, "dur": 0.4, "text": "once,"}, {"t": 7.66, "dur": 0.08, "text": "then"}, {"t": 7.74, "dur": 0.3, "text": "again,"}]}, {"t": 8.34, "dur": 0.34, "text": "softer.", "words": [{"t": 8.34, "dur": 0.34, "text": "softer."}]}, {"t": 9.4, "dur": 1.6, "text": "The way memory asks before it", "words": [{"t": 9.4, "dur": 0.08, "text": "The"}, {"t": 9.48, "dur": 0.14, "text": "way"}, {"t": 9.62, "dur": 0.28, "text": "memory"}, {"t": 9.9, "dur": 0.46, "text": "asks"}, {"t": 10.36, "dur": 0.42, "text": "before"}, {"t": 10.78, "dur": 0.22, "text": "it"}]}, {"t": 11.0, "dur": 0.3, "text": "stays.", "words": [{"t": 11.0, "dur": 0.3, "text": "stays."}]}, {"t": 12.42, "dur": 1.38, "text": "Somewhere a train unbuttons", "words": [{"t": 12.42, "dur": 0.28, "text": "Somewhere"}, {"t": 12.7, "dur": 0.26, "text": "a"}, {"t": 12.96, "dur": 0.24, "text": "train"}, {"t": 13.2, "dur": 0.6, "text": "unbuttons"}]}, {"t": 13.8, "dur": 0.42, "text": "the night.", "words": [{"t": 13.8, "dur": 0.16, "text": "the"}, {"t": 13.96, "dur": 0.26, "text": "night."}]}, {"t": 15.04, "dur": 1.74, "text": "The city hums one long grey", "words": [{"t": 15.04, "dur": 0.1, "text": "The"}, {"t": 15.14, "dur": 0.24, "text": "city"}, {"t": 15.38, "dur": 0.52, "text": "hums"}, {"t": 15.9, "dur": 0.2, "text": "one"}, {"t": 16.1, "dur": 0.38, "text": "long"}, {"t": 16.48, "dur": 0.3, "text": "grey"}]}, {"t": 16.78, "dur": 0.5, "text": "vowel.", "words": [{"t": 16.78, "dur": 0.5, "text": "vowel."}]}, {"t": 17.92, "dur": 1.92, "text": "I pour the tea a lep grow cold,", "words": [{"t": 17.92, "dur": 0.16, "text": "I"}, {"t": 18.08, "dur": 0.24, "text": "pour"}, {"t": 18.32, "dur": 0.18, "text": "the"}, {"t": 18.5, "dur": 0.28, "text": "tea"}, {"t": 18.78, "dur": 0.14, "text": "a"}, {"t": 18.92, "dur": 0.24, "text": "lep"}, {"t": 19.16, "dur": 0.24, "text": "grow"}, {"t": 19.4, "dur": 0.44, "text": "cold,"}]}, {"t": 20.16, "dur": 0.98, "text": "and listen to the cabinets", "words": [{"t": 20.16, "dur": 0.08, "text": "and"}, {"t": 20.24, "dur": 0.22, "text": "listen"}, {"t": 20.46, "dur": 0.2, "text": "to"}, {"t": 20.66, "dur": 0.16, "text": "the"}, {"t": 20.82, "dur": 0.32, "text": "cabinets"}]}, {"t": 21.14, "dur": 0.38, "text": "settle.", "words": [{"t": 21.14, "dur": 0.38, "text": "settle."}]}, {"t": 21.92, "dur": 1.02, "text": "Not everything ends.", "words": [{"t": 21.92, "dur": 0.16, "text": "Not"}, {"t": 22.08, "dur": 0.24, "text": "everything"}, {"t": 22.32, "dur": 0.62, "text": "ends."}]}, {"t": 23.6, "dur": 1.38, "text": "Some things only lose their", "words": [{"t": 23.6, "dur": 0.22, "text": "Some"}, {"t": 23.82, "dur": 0.22, "text": "things"}, {"t": 24.04, "dur": 0.34, "text": "only"}, {"t": 24.38, "dur": 0.32, "text": "lose"}, {"t": 24.7, "dur": 0.28, "text": "their"}]}, {"t": 24.98, "dur": 1.52, "text": "names, and then lean closer, like", "words": [{"t": 24.98, "dur": 0.32, "text": "names,"}, {"t": 25.46, "dur": 0.08, "text": "and"}, {"t": 25.54, "dur": 0.16, "text": "then"}, {"t": 25.7, "dur": 0.2, "text": "lean"}, {"t": 25.9, "dur": 0.56, "text": "closer,"}, {"t": 26.72, "dur": 0.2, "text": "like"}]}, {"t": 26.92, "dur": 1.46, "text": "furniture in a small room,", "words": [{"t": 26.92, "dur": 0.42, "text": "furniture"}, {"t": 27.34, "dur": 0.36, "text": "in"}, {"t": 27.7, "dur": 0.12, "text": "a"}, {"t": 27.82, "dur": 0.2, "text": "small"}, {"t": 28.02, "dur": 0.36, "text": "room,"}]}, {"t": 28.38, "dur": 1.96, "text": "patient as flour, heavy as", "words": [{"t": 28.38, "dur": 0.74, "text": "patient"}, {"t": 29.12, "dur": 0.46, "text": "as"}, {"t": 29.58, "dur": 0.38, "text": "flour,"}, {"t": 30.42, "dur": 0.2, "text": "heavy"}, {"t": 30.62, "dur": 0.18, "text": "as"}]}, {"t": 30.8, "dur": 0.28, "text": "sleep.", "words": [{"t": 30.8, "dur": 0.28, "text": "sleep."}]}, {"t": 32.06, "dur": 1.1, "text": "The stars are crumbs on the", "words": [{"t": 32.06, "dur": 0.12, "text": "The"}, {"t": 32.18, "dur": 0.22, "text": "stars"}, {"t": 32.4, "dur": 0.18, "text": "are"}, {"t": 32.58, "dur": 0.26, "text": "crumbs"}, {"t": 32.84, "dur": 0.2, "text": "on"}, {"t": 33.04, "dur": 0.12, "text": "the"}]}, {"t": 33.16, "dur": 0.74, "text": "tablecloth.", "words": [{"t": 33.16, "dur": 0.74, "text": "tablecloth."}]}, {"t": 34.48, "dur": 0.92, "text": "I wipe them off.", "words": [{"t": 34.48, "dur": 0.18, "text": "I"}, {"t": 34.66, "dur": 0.24, "text": "wipe"}, {"t": 34.9, "dur": 0.22, "text": "them"}, {"t": 35.12, "dur": 0.28, "text": "off."}]}, {"t": 36.22, "dur": 1.54, "text": "The dark sits down beside me,", "words": [{"t": 36.22, "dur": 0.1, "text": "The"}, {"t": 36.32, "dur": 0.26, "text": "dark"}, {"t": 36.58, "dur": 0.24, "text": "sits"}, {"t": 36.82, "dur": 0.32, "text": "down"}, {"t": 37.14, "dur": 0.26, "text": "beside"}, {"t": 37.4, "dur": 0.36, "text": "me,"}]}, {"t": 38.06, "dur": 1.14, "text": "quiet, asking for a spoon.", "words": [{"t": 38.06, "dur": 0.3, "text": "quiet,"}, {"t": 38.64, "dur": 0.24, "text": "asking"}, {"t": 38.88, "dur": 0.24, "text": "for"}, {"t": 39.12, "dur": 0.12, "text": "a"}, {"t": 39.24, "dur": 0.24, "text": "spoon."}]}]};
+      window.__narrOffset = 0.60;
+      window.__ccHide = [];
+      window.__timelines = window.__timelines || {};
+      window.__timelines["root"] = gsap.timeline({ paused: true });
+    </script>
+
+    <script>
+      (function () {
+        var karaoke = window.__karaoke;
+        if (!karaoke || !karaoke.lines || !karaoke.lines.length) return;
+        var OFF = window.__narrOffset || 0;
+        var stage = document.getElementById("cap-stage");
+        var rows = [];
+        for (var i = 0; i < karaoke.lines.length; i++) {
+          var row = document.createElement("div");
+          row.className = "cap-row";
+          row.id = "cap-row-" + i;
+          row.textContent = karaoke.lines[i].text.replace(/\\s+$/, "");
+          stage.appendChild(row);
+          rows.push(row);
+        }
+
+        var tl = window.__timelines["root"];
+        var FADE_IN = 0.26, FADE_OUT = 0.2, LEAD = 0.14;
+
+        for (var i = 0; i < rows.length; i++) {
+          var line = karaoke.lines[i];
+          var entry = Math.max(0, line.t + OFF - LEAD);
+          var next = i + 1 < karaoke.lines.length ? karaoke.lines[i + 1].t + OFF
+                                                  : line.t + OFF + line.dur + 0.4;
+          var exit = Math.max(entry + FADE_IN + 0.1, next - LEAD - FADE_OUT);
+          gsap.set(rows[i], { opacity: 0 });
+          tl.to(rows[i], { opacity: 1, duration: FADE_IN, ease: "power1.out" }, entry);
+          tl.to(rows[i], { opacity: 0, duration: FADE_OUT, ease: "power1.in" }, exit);
+        }
+
+        if (window.__ccHide && window.__ccHide.length) {
+          for (var h = 0; h < window.__ccHide.length; h++) {
+            var ws = window.__ccHide[h][0], we = window.__ccHide[h][1];
+            tl.fromTo(stage, { opacity: 1 }, { opacity: 0, duration: 0.01 }, ws + 0.01);
+            tl.fromTo(stage, { opacity: 0 }, { opacity: 1, duration: 0.01 }, we + 0.01);
+          }
+        }
+      })();
+    </script>
+
+  </body>
+</html>

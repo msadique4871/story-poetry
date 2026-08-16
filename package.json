@@ -1,0 +1,12 @@
+{
+  "name": "story-three-weeks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.7.109 preview",
+    "check": "npx --yes hyperframes@0.7.109 check",
+    "render": "npx --yes hyperframes@0.7.109 render",
+    "gen:assets": "python3 tools/gen_assets.py",
+    "gen:comp": "python3 tools/gen_composition.py"
+  }
+}
